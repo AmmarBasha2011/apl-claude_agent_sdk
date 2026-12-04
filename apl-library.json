@@ -1,0 +1,20 @@
+{
+  "name": "claude_agent_sdk",
+  "package": "claude-agent-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة claude_agent_sdk — مكتبة claude_agent_sdk للغة APL للغة APL",
+  "description": "مكتبة claude_agent_sdk للغة APL. كلمات عربية للغة APL تلف حزمة claude_agent_sdk.",
+  "entry": "claude_agent_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "claude-agent-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "claude_agent_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-claude_agent_sdk"
+}
